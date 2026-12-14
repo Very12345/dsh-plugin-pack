@@ -1,0 +1,240 @@
+{
+  "harness": "0.3.0-rc.1",
+  "version": "2026.12.14",
+  "plugins": [
+    {
+      "name": "@very12345/dsh-archive-delete",
+      "version": "0.3.6",
+      "repo": "Very12345/dsh-archive-delete",
+      "sha": "445fbfb9cc9e998b2b698ed673f44739948960f4",
+      "title": "归档管理",
+      "description": "删除已归档会话，操作前请确认",
+      "spec": "github:Very12345/dsh-archive-delete#445fbfb9cc9e998b2b698ed673f44739948960f4"
+    },
+    {
+      "name": "@very12345/dsh-bash-windows",
+      "version": "0.2.6",
+      "repo": "Very12345/dsh-bash-windows",
+      "sha": "a30c548aded985783c32d5adcbc786faa540a565",
+      "title": "Git Bash",
+      "description": "Windows 下切换 Git Bash 和 PowerShell",
+      "spec": "github:Very12345/dsh-bash-windows#a30c548aded985783c32d5adcbc786faa540a565"
+    },
+    {
+      "name": "@very12345/dsh-codex-pet",
+      "version": "0.5.7",
+      "repo": "Very12345/dsh-codex-pet",
+      "sha": "9566a1f41b9dc3c29c007361285a213dcd1b88c0",
+      "title": "桌面宠物",
+      "description": "用悬浮窗口查看任务进度和提醒",
+      "spec": "github:Very12345/dsh-codex-pet#9566a1f41b9dc3c29c007361285a213dcd1b88c0"
+    },
+    {
+      "name": "@very12345/dsh-computer-use-windows",
+      "version": "0.6.6",
+      "repo": "Very12345/dsh-computer-use-windows",
+      "sha": "3fe4fd73e940c0a5482e3b2a8f02cfcbee0049e1",
+      "title": "Windows 电脑操作",
+      "description": "控制桌面窗口和输入，仅限 Windows，请核对授权",
+      "spec": "github:Very12345/dsh-computer-use-windows#3fe4fd73e940c0a5482e3b2a8f02cfcbee0049e1"
+    },
+    {
+      "name": "@very12345/dsh-lark-link",
+      "version": "0.6.0-webagent.13",
+      "repo": "Very12345/dsh-lark-link",
+      "sha": "8d266f84960f3890f40edf4a7173e859b88cdbea",
+      "title": "飞书 / Lark",
+      "description": "通过飞书收发任务，需自行配置",
+      "spec": "github:Very12345/dsh-lark-link#8d266f84960f3890f40edf4a7173e859b88cdbea"
+    },
+    {
+      "name": "@very12345/dsh-skill-manager",
+      "version": "0.4.1",
+      "repo": "Very12345/dsh-skill-manager",
+      "sha": "0785d5fcb5eb33e98416acd0d2299d37d894350a",
+      "title": "技能管理",
+      "description": "预览、安装、合并及回退技能",
+      "spec": "github:Very12345/dsh-skill-manager#0785d5fcb5eb33e98416acd0d2299d37d894350a"
+    },
+    {
+      "name": "@very12345/dsh-ssh-workspace",
+      "version": "0.1.13",
+      "repo": "Very12345/dsh-ssh-workspace",
+      "sha": "f91cbdec0d485e98efa638d468b2465f1317afaf",
+      "title": "SSH 工作区",
+      "description": "连接你有权限使用的 Linux 或 macOS 主机",
+      "spec": "github:Very12345/dsh-ssh-workspace#f91cbdec0d485e98efa638d468b2465f1317afaf"
+    },
+    {
+      "name": "dsh-agent-session-import",
+      "version": "0.3.8-very12345.1",
+      "repo": "Very12345/dsh-agent-session-import",
+      "sha": "a0a7c11b50f980d6c4b3aa2ee7c1e0c229347ba0",
+      "title": "对话导入",
+      "description": "导入 Codex、Claude Code、Cursor、ZCode 和 Kimi 的本地会话",
+      "spec": "github:Very12345/dsh-agent-session-import#a0a7c11b50f980d6c4b3aa2ee7c1e0c229347ba0"
+    },
+    {
+      "name": "dsh-bili-search",
+      "version": "0.1.2",
+      "repo": "Very12345/dsh-bili-search",
+      "sha": "d752d9c43907b2ad32ed850a4faefca3d30fc494",
+      "title": "B 站搜索",
+      "description": "搜索视频、读取字幕",
+      "spec": "github:Very12345/dsh-bili-search#d752d9c43907b2ad32ed850a4faefca3d30fc494"
+    },
+    {
+      "name": "dsh-cross-session-approval",
+      "version": "0.3.13",
+      "repo": "Very12345/dsh-cross-session-approval",
+      "sha": "6fce22f52fae9d8af34c12022236e4a4ce05e719",
+      "title": "跨会话协作",
+      "description": "向其他会话分派任务和接收回报，含审批桥",
+      "spec": "github:Very12345/dsh-cross-session-approval#6fce22f52fae9d8af34c12022236e4a4ce05e719"
+    },
+    {
+      "name": "dsh-import-compact",
+      "version": "0.5.0",
+      "repo": "Very12345/dsh-import-compact",
+      "sha": "c4c91bbfa3146985b8d292f1d444ef939121f203",
+      "title": "导入压缩",
+      "description": "控制导入后的上下文长度",
+      "spec": "github:Very12345/dsh-import-compact#c4c91bbfa3146985b8d292f1d444ef939121f203"
+    },
+    {
+      "name": "dshmarket",
+      "version": "1.88.1",
+      "repo": "dsh-market/dsh-market",
+      "title": "插件市场",
+      "spec": "dshmarket@1.88.1"
+    },
+    {
+      "name": "@restregular/dsh-memory",
+      "version": "0.60.2",
+      "repo": "RestRegular/dsh-memory",
+      "title": "项目记忆",
+      "spec": "@restregular/dsh-memory@0.60.2"
+    },
+    {
+      "name": "dsh-context",
+      "version": "0.94.1",
+      "repo": "bowenliang123/dsh-context",
+      "title": "上下文与编队",
+      "spec": "dsh-context@0.94.1"
+    },
+    {
+      "name": "dsh-mermaid",
+      "version": "0.5.3",
+      "repo": "MrmoLabs/dsh-mermaid",
+      "title": "流程图",
+      "spec": "dsh-mermaid@0.5.3"
+    },
+    {
+      "name": "@linxin666/dsh-client-ui-task-board",
+      "version": "0.4.25",
+      "repo": "zhu1090093659/dsh-web",
+      "title": "任务看板",
+      "spec": "@linxin666/dsh-client-ui-task-board@0.4.25"
+    },
+    {
+      "name": "dsh-free-search",
+      "version": "1.1.1",
+      "repo": "DDDMUC/dsh-free-search",
+      "title": "多引擎搜索",
+      "spec": "dsh-free-search@1.1.1"
+    },
+    {
+      "name": "dsh-connect-workbuddy",
+      "version": "5.39.0",
+      "repo": "dingminhua/dsh-connect-workbuddy",
+      "title": "WorkBuddy 接入",
+      "spec": "dsh-connect-workbuddy@5.39.0"
+    },
+    {
+      "name": "@deepseek-ai/dsh-subagent-codex",
+      "version": "0.3.0-rc.1",
+      "repo": "deepseek-ai/deepseek-harness",
+      "title": "Codex 子智能体",
+      "spec": "@deepseek-ai/dsh-subagent-codex@0.3.0-rc.1"
+    },
+    {
+      "name": "dsh-our-free-model",
+      "version": "3.1.0",
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "title": "Our Free Model · 第三方模型渠道",
+      "sha": "6361c6276b9658ae59b8d41f8077d1fdfe62094e",
+      "spec": "github:Ebony-Vinyl/dsh-our-free-model#6361c6276b9658ae59b8d41f8077d1fdfe62094e"
+    },
+    {
+      "name": "dsh-our-free-model-balance-zxp",
+      "version": "1.1.1",
+      "repo": "zengxiangpeng123/dsh-our-free-model-balance-zxp",
+      "title": "用量与余额，需先安装 Our Free Model",
+      "spec": "dsh-our-free-model-balance-zxp@1.1.1"
+    },
+    {
+      "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
+      "version": "0.6.0",
+      "repo": "Tencent/BrowserSkill",
+      "title": "Browser Skill · 另需 bsk 和浏览器扩展",
+      "spec": "@wxg-prc-cpg/browser-skill-dsh-plugin@0.6.0"
+    },
+    {
+      "name": "dsh-bili-scroll",
+      "version": "2.5.4",
+      "repo": "c1overzz/dsh-bili-scroll",
+      "title": "B 站自动浏览，启用前检查账号与定时设置",
+      "spec": "dsh-bili-scroll@2.5.4"
+    }
+  ],
+  "presets": {
+    "lite": [
+      "@very12345/dsh-skill-manager",
+      "dsh-agent-session-import",
+      "dsh-import-compact"
+    ],
+    "developer": [
+      "@very12345/dsh-skill-manager",
+      "dsh-agent-session-import",
+      "dsh-import-compact",
+      "@very12345/dsh-bash-windows",
+      "@very12345/dsh-ssh-workspace",
+      "dsh-cross-session-approval"
+    ],
+    "full": [
+      "@very12345/dsh-archive-delete",
+      "@very12345/dsh-bash-windows",
+      "@very12345/dsh-codex-pet",
+      "@very12345/dsh-computer-use-windows",
+      "@very12345/dsh-lark-link",
+      "@very12345/dsh-skill-manager",
+      "@very12345/dsh-ssh-workspace",
+      "dsh-agent-session-import",
+      "dsh-bili-search",
+      "dsh-cross-session-approval",
+      "dsh-import-compact"
+    ],
+    "recommended": [
+      "@very12345/dsh-skill-manager",
+      "dsh-agent-session-import",
+      "dsh-import-compact",
+      "dsh-cross-session-approval",
+      "dshmarket",
+      "@restregular/dsh-memory",
+      "dsh-context",
+      "dsh-mermaid",
+      "@linxin666/dsh-client-ui-task-board",
+      "dsh-free-search"
+    ],
+    "models": [
+      "dsh-connect-workbuddy",
+      "@deepseek-ai/dsh-subagent-codex",
+      "dsh-our-free-model",
+      "dsh-our-free-model-balance-zxp"
+    ],
+    "extras": [
+      "@wxg-prc-cpg/browser-skill-dsh-plugin",
+      "dsh-bili-scroll"
+    ]
+  }
+}
