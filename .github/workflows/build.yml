@@ -41,4 +41,4 @@ jobs:
           cd dist
           sha256sum -c SHA256SUMS
           tag="v$(jq -r .version pack.json)"
-          gh release create "$tag" ./* -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "DSH Plugin Pack $tag" --notes "全量清单见 pack.json。手动安装请按首页说明依次安装 maintainer.dshpack.tgz、Our Free Model 和 all.plugins.txt。"
+          gh release create "$tag" ./* -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "DSH Plugin Pack $tag" --notes "生产力插件清单见 pack.json。手动安装请按首页说明依次安装 maintainer.dshpack.tgz 和 all.plugins.txt。"

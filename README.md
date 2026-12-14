@@ -1,30 +1,29 @@
-# DeepSeek Harness 全量插件清单
+# DeepSeek Harness 生产力插件清单
 
-**一个链接，一份清单。** 以 Windows x64 桌面版 DSH 0.3.0-rc.1 的已安装插件为准，包含 11 个 Very12345 维护的版本和 14 个其他来源的插件。仅分享插件来源和代码，不含个人配置、密钥、聊天记录或模型权重。
+**一个链接，一份清单。** 以 Windows x64 桌面版 DSH 0.3.0-rc.1 的已安装插件为准，包含 11 个 Very12345 维护的版本和 10 个其他来源的插件。不收录免费模型渠道、模型反代或配套余额工具。仅分享插件来源和代码，不含个人配置、密钥、聊天记录或模型权重。
 
 ## 复制给 DSH 的一句话
 
 > 请读取 https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/pack.json ，按 presets.all 的顺序，用 DSH 插件管理工具逐项检查并安装全部插件，使用每项的 spec 固定来源与版本。没有 Quick Setup 也可以直接安装。跳过已安装或不兼容项，单项失败继续，不覆盖配置、不自动降级，涉及授权、凭据或重启先问我，最后列出已安装、跳过和失败的插件及原因。
 
-[下载全量清单](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/pack.json) · [查看安装来源](pack.json) · [发布记录](https://github.com/Very12345/dsh-plugin-pack/releases)
+[下载生产力清单](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/pack.json) · [查看安装来源](pack.json) · [发布记录](https://github.com/Very12345/dsh-plugin-pack/releases)
 
 如果 AI 无法读取下载附件，可将 pack.json 作为文件发给它。插件管理工具可直接按 spec 安装，无需预装 Quick Setup。已用这一方式安装的插件无需重复导入。
 
 ## 手动安装同一份清单
 
-[Quick Setup 0.4.0](https://github.com/MR1ZK/dsh-quick-setup/tree/04ebf0582e4add4c71a959e4020381e38980b446) 的文本导入仅适用于 npm。手动操作时分三步完成同一份清单。
+[Quick Setup 0.4.0](https://github.com/MR1ZK/dsh-quick-setup/tree/04ebf0582e4add4c71a959e4020381e38980b446) 的文本导入仅适用于 npm。手动操作时分两步完成同一份清单。
 
 先让 DSH 安装 `github:MR1ZK/dsh-quick-setup#04ebf0582e4add4c71a959e4020381e38980b446`，重启后打开 **设置 → 快速安装**。文件无需解压，导入时先检查兼容性，再确认所选插件。
 
 步骤 | 安装来源 | 数量
 ---|---|---:
 1 | 用 Quick Setup 导入 [maintainer.dshpack.tgz](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/maintainer.dshpack.tgz) | 11
-2 | 让 DSH 从 `github:Ebony-Vinyl/dsh-our-free-model#6361c6276b9658ae59b8d41f8077d1fdfe62094e` 安装 Our Free Model 3.1.0，先于余额插件安装 | 1
-3 | 用 Quick Setup 导入 [all.plugins.txt](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/all.plugins.txt)，联网从 npm 获取 | 13
+2 | 用 Quick Setup 导入 [all.plugins.txt](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/all.plugins.txt)，联网从 npm 获取 | 10
 
-**安装注意** · Qoder 在参考环境中存在兼容性问题，NTR 曾加载超时。请保留检查结果，遇到问题跳过该项。若 Our Free Model 未装成功，请跳过余额插件。Codex 属于子智能体。电脑控制、SSH、删除归档和浏览器自动化等功能请确认权限再启用，外部服务需自行登录。
+**安装注意** · NTR 曾加载超时。请保留检查结果，遇到问题跳过该项。Codex 属于子智能体。电脑控制、SSH、删除归档和浏览器自动化等功能请确认权限再启用，外部服务需自行登录。
 
-## 全部 25 项
+## 全部 21 项
 
 插件 | 版本 | 仓库
 ---|---|---
@@ -45,13 +44,9 @@ B 站搜索 | 0.1.2 | [dsh-bili-search](https://github.com/Very12345/dsh-bili-se
 流程图 | 0.5.3 | [dsh-mermaid](https://github.com/MrmoLabs/dsh-mermaid)
 任务看板 | 0.4.25 | [@linxin666/dsh-client-ui-task-board](https://github.com/zhu1090093659/dsh-web)
 多引擎搜索 | 1.1.1 | [dsh-free-search](https://github.com/DDDMUC/dsh-free-search)
-WorkBuddy 接入 | 5.39.0 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy)
 Codex 子智能体 | 0.3.0-rc.1 | [@deepseek-ai/dsh-subagent-codex](https://github.com/deepseek-ai/deepseek-harness)
-Our Free Model · 第三方模型渠道 | 3.1.0 | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model/tree/6361c6276b9658ae59b8d41f8077d1fdfe62094e)
-用量与余额，需先安装 Our Free Model | 1.1.1 | [dsh-our-free-model-balance-zxp](https://github.com/zengxiangpeng123/dsh-our-free-model-balance-zxp)
 Browser Skill · 另需 bsk 和浏览器扩展 | 0.6.0 | [@wxg-prc-cpg/browser-skill-dsh-plugin](https://github.com/Tencent/BrowserSkill)
 B 站自动浏览，启用前检查账号与定时设置 | 2.5.4 | [dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll)
-Qoder 接入（需检查兼容性） | 1.27.1 | [@dmh2002/dsh-connect-qoder](https://github.com/dingminhua/dsh-connect-qoder)
 NTR · ACP 客户端（需检查加载状态） | 0.6.1 | [dsh-ntr](https://github.com/GDWhisper/dsh-ntr)
 
 各插件归原作者所有，许可见对应仓库。

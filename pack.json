@@ -1,6 +1,6 @@
 {
   "harness": "0.3.0-rc.1",
-  "version": "2026.12.14.2",
+  "version": "2026.12.14.3",
   "plugins": [
     {
       "name": "@very12345/dsh-archive-delete",
@@ -144,33 +144,11 @@
       "spec": "dsh-free-search@1.1.1"
     },
     {
-      "name": "dsh-connect-workbuddy",
-      "version": "5.39.0",
-      "repo": "dingminhua/dsh-connect-workbuddy",
-      "title": "WorkBuddy 接入",
-      "spec": "dsh-connect-workbuddy@5.39.0"
-    },
-    {
       "name": "@deepseek-ai/dsh-subagent-codex",
       "version": "0.3.0-rc.1",
       "repo": "deepseek-ai/deepseek-harness",
       "title": "Codex 子智能体",
       "spec": "@deepseek-ai/dsh-subagent-codex@0.3.0-rc.1"
-    },
-    {
-      "name": "dsh-our-free-model",
-      "version": "3.1.0",
-      "repo": "Ebony-Vinyl/dsh-our-free-model",
-      "title": "Our Free Model · 第三方模型渠道",
-      "sha": "6361c6276b9658ae59b8d41f8077d1fdfe62094e",
-      "spec": "github:Ebony-Vinyl/dsh-our-free-model#6361c6276b9658ae59b8d41f8077d1fdfe62094e"
-    },
-    {
-      "name": "dsh-our-free-model-balance-zxp",
-      "version": "1.1.1",
-      "repo": "zengxiangpeng123/dsh-our-free-model-balance-zxp",
-      "title": "用量与余额，需先安装 Our Free Model",
-      "spec": "dsh-our-free-model-balance-zxp@1.1.1"
     },
     {
       "name": "@wxg-prc-cpg/browser-skill-dsh-plugin",
@@ -185,13 +163,6 @@
       "repo": "c1overzz/dsh-bili-scroll",
       "title": "B 站自动浏览，启用前检查账号与定时设置",
       "spec": "dsh-bili-scroll@2.5.4"
-    },
-    {
-      "name": "@dmh2002/dsh-connect-qoder",
-      "version": "1.27.1",
-      "repo": "dingminhua/dsh-connect-qoder",
-      "title": "Qoder 接入（需检查兼容性）",
-      "spec": "@dmh2002/dsh-connect-qoder@1.27.1"
     },
     {
       "name": "dsh-ntr",
@@ -220,13 +191,9 @@
       "dsh-mermaid",
       "@linxin666/dsh-client-ui-task-board",
       "dsh-free-search",
-      "dsh-connect-workbuddy",
       "@deepseek-ai/dsh-subagent-codex",
-      "dsh-our-free-model",
-      "dsh-our-free-model-balance-zxp",
       "@wxg-prc-cpg/browser-skill-dsh-plugin",
       "dsh-bili-scroll",
-      "@dmh2002/dsh-connect-qoder",
       "dsh-ntr"
     ]
   },
