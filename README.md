@@ -1,66 +1,32 @@
-# DeepSeek Harness 插件包
+# DeepSeek Harness 全量插件清单
 
-给想在 DSH 里接续旧对话、记住项目进度、用流程图和看板汇报工作的人。按 Windows x64 桌面版 0.3.0-rc.1 整理。共 23 项，含 11 个 Very12345 维护的版本和 12 个其他来源的插件。各插件归原作者所有，许可见对应仓库。
+**一个链接，一份清单。** 以 Windows x64 桌面版 DSH 0.3.0-rc.1 的已安装插件为准，包含 11 个 Very12345 维护的版本和 14 个其他来源的插件。仅分享插件来源和代码，不含个人配置、密钥、聊天记录或模型权重。
 
-**第一次用？建议先装推荐组合。** 只要把本页链接发给朋友，无需传个人配置目录。
+## 复制给 DSH 的一句话
 
-## 用 Quick Setup 安装
+> 请读取 https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/pack.json ，按 presets.all 的顺序，用 DSH 插件管理工具逐项检查并安装全部插件，使用每项的 spec 固定来源与版本。没有 Quick Setup 也可以直接安装。跳过已安装或不兼容项，单项失败继续，不覆盖配置、不自动降级，涉及授权、凭据或重启先问我，最后列出已安装、跳过和失败的插件及原因。
 
-1. 在 DSH 插件管理中从 GitHub 安装 [Quick Setup 0.4.0](https://github.com/MR1ZK/dsh-quick-setup/tree/04ebf0582e4add4c71a959e4020381e38980b446)。也可以把下面这句发给 DSH。
+[下载全量清单](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/pack.json) · [查看安装来源](pack.json) · [发布记录](https://github.com/Very12345/dsh-plugin-pack/releases)
 
-   > 请使用插件管理工具安装 github:MR1ZK/dsh-quick-setup#04ebf0582e4add4c71a959e4020381e38980b446 ，只安装这一个插件，遇到构建授权先问我。
+如果 AI 无法读取下载附件，可将 pack.json 作为文件发给它。插件管理工具可直接按 spec 安装，无需预装 Quick Setup。已用这一方式安装的插件无需重复导入。
 
-2. 重启 DSH，打开 **设置 → 快速安装**。下载下面选定的文件，保留原文件名，压缩包不用解压。
-3. **选择文件 → 检查兼容性 → 安装选中的插件**。每次选一个文件。跳过已安装或不兼容的项目。安装需要联网，检查插件权限后再批准构建。
+## 手动安装同一份清单
 
-组合 | 下载 | 内容
----|---|---
-⭐ 推荐 · 10 项 | ① [recommended.dshpack.tgz](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/recommended.dshpack.tgz) <br>② [recommended.plugins.txt](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/recommended.plugins.txt) | ① 技能管理、对话导入、导入压缩、跨会话协作 <br>② 市场、记忆、上下文、流程图、任务看板、搜索
-轻量 · 3 项 | [lite.dshpack.tgz](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/lite.dshpack.tgz) | 技能管理、对话导入、导入压缩
-开发 · 6 项 | [developer.dshpack.tgz](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/developer.dshpack.tgz) | 轻量版加 Git Bash、SSH 工作区、跨会话协作
-Very12345 全集 · 11 项 | [full.dshpack.tgz](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/full.dshpack.tgz) | 仅下方 Very12345 维护的版本，含电脑操作、归档删除等，请按需勾选
+[Quick Setup 0.4.0](https://github.com/MR1ZK/dsh-quick-setup/tree/04ebf0582e4add4c71a959e4020381e38980b446) 的文本导入仅适用于 npm。手动操作时分三步完成同一份清单。
 
-各组合有重叠，任选一种即可。想要更完整的环境，可以选 **全集 + 推荐的第②份**，再按需加下面的扩展。
+先让 DSH 安装 `github:MR1ZK/dsh-quick-setup#04ebf0582e4add4c71a959e4020381e38980b446`，重启后打开 **设置 → 快速安装**。文件无需解压，导入时先检查兼容性，再确认所选插件。
 
-## 模型与工具接入（可选）
+步骤 | 安装来源 | 数量
+---|---|---:
+1 | 用 Quick Setup 导入 [maintainer.dshpack.tgz](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/maintainer.dshpack.tgz) | 11
+2 | 让 DSH 从 `github:Ebony-Vinyl/dsh-our-free-model#6361c6276b9658ae59b8d41f8077d1fdfe62094e` 安装 Our Free Model 3.1.0，先于余额插件安装 | 1
+3 | 用 Quick Setup 导入 [all.plugins.txt](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/all.plugins.txt)，联网从 npm 获取 | 13
 
-- **WorkBuddy 和 Codex 子智能体** · 导入 [models.plugins.txt](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/models.plugins.txt)，按需勾选。Codex 是子智能体，安装后不一定出现在主模型下拉框。
-- **Our Free Model 3.1.0** · 在 DSH 里发送下方这句话。Quick Setup 的文本清单从 npm 获取插件，这个版本单独走 GitHub，以免装到同名旧版。
-  
-  > 请使用插件管理工具安装 github:Ebony-Vinyl/dsh-our-free-model#6361c6276b9658ae59b8d41f8077d1fdfe62094e ，核对版本为 3.1.0，暂不配置任何凭据。
+**安装注意** · Qoder 在参考环境中存在兼容性问题，NTR 曾加载超时。请保留检查结果，遇到问题跳过该项。若 Our Free Model 未装成功，请跳过余额插件。Codex 属于子智能体。电脑控制、SSH、删除归档和浏览器自动化等功能请确认权限再启用，外部服务需自行登录。
 
-- **余额查询** · 安装 Our Free Model 后再导入 [balance.plugins.txt](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/balance.plugins.txt)。
-- **浏览器与 B 站扩展** · [extras.plugins.txt](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/extras.plugins.txt)，按需选择。浏览器控制需要额外组件。
+## 全部 25 项
 
-这里分享的是插件代码或安装来源。模型权重、登录状态、密钥、聊天记录和个人设置均不随包分发。请自行登录，使用第三方模型渠道前确认数据去向。
-
-插件 | 版本 | 来源
----|---|---
-WorkBuddy 接入 | 5.39.0 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy)
-Codex 子智能体 | 0.3.0-rc.1 | [@deepseek-ai/dsh-subagent-codex](https://github.com/deepseek-ai/deepseek-harness)
-Our Free Model · 第三方模型渠道 | 3.1.0 | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model/tree/6361c6276b9658ae59b8d41f8077d1fdfe62094e)
-用量与余额，需先安装 Our Free Model | 1.1.1 | [dsh-our-free-model-balance-zxp](https://github.com/zengxiangpeng123/dsh-our-free-model-balance-zxp)
-Browser Skill · 另需 bsk 和浏览器扩展 | 0.6.0 | [@wxg-prc-cpg/browser-skill-dsh-plugin](https://github.com/Tencent/BrowserSkill)
-B 站自动浏览，启用前检查账号与定时设置 | 2.5.4 | [dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll)
-
-## 装好后试试
-
-> 请根据本次实际改动，用 Mermaid 画一张工作流程图，标明已完成、待验证和阻塞项。接着用三行写出下次接手所需的文件、决定和下一步。没有验证的结果请保留为待验证。
-
-### 推荐组合中的社区插件
-
-插件 | 版本 | 来源
----|---|---
-插件市场 | 1.88.1 | [dshmarket](https://github.com/dsh-market/dsh-market)
-项目记忆 | 0.60.2 | [@restregular/dsh-memory](https://github.com/RestRegular/dsh-memory)
-上下文与编队 | 0.94.1 | [dsh-context](https://github.com/bowenliang123/dsh-context)
-流程图 | 0.5.3 | [dsh-mermaid](https://github.com/MrmoLabs/dsh-mermaid)
-任务看板 | 0.4.25 | [@linxin666/dsh-client-ui-task-board](https://github.com/zhu1090093659/dsh-web)
-多引擎搜索 | 1.1.1 | [dsh-free-search](https://github.com/DDDMUC/dsh-free-search)
-
-### Very12345 维护的版本
-
-插件 | 版本 | 来源
+插件 | 版本 | 仓库
 ---|---|---
 归档管理 | 0.3.6 | [@very12345/dsh-archive-delete](https://github.com/Very12345/dsh-archive-delete/tree/445fbfb9cc9e998b2b698ed673f44739948960f4)
 Git Bash | 0.2.6 | [@very12345/dsh-bash-windows](https://github.com/Very12345/dsh-bash-windows/tree/a30c548aded985783c32d5adcbc786faa540a565)
@@ -73,6 +39,22 @@ SSH 工作区 | 0.1.13 | [@very12345/dsh-ssh-workspace](https://github.com/Very1
 B 站搜索 | 0.1.2 | [dsh-bili-search](https://github.com/Very12345/dsh-bili-search/tree/d752d9c43907b2ad32ed850a4faefca3d30fc494)
 跨会话协作 | 0.3.13 | [dsh-cross-session-approval](https://github.com/Very12345/dsh-cross-session-approval/tree/6fce22f52fae9d8af34c12022236e4a4ce05e719)
 导入压缩 | 0.5.0 | [dsh-import-compact](https://github.com/Very12345/dsh-import-compact/tree/c4c91bbfa3146985b8d292f1d444ef939121f203)
+插件市场 | 1.88.1 | [dshmarket](https://github.com/dsh-market/dsh-market)
+项目记忆 | 0.60.2 | [@restregular/dsh-memory](https://github.com/RestRegular/dsh-memory)
+上下文与编队 | 0.94.1 | [dsh-context](https://github.com/bowenliang123/dsh-context)
+流程图 | 0.5.3 | [dsh-mermaid](https://github.com/MrmoLabs/dsh-mermaid)
+任务看板 | 0.4.25 | [@linxin666/dsh-client-ui-task-board](https://github.com/zhu1090093659/dsh-web)
+多引擎搜索 | 1.1.1 | [dsh-free-search](https://github.com/DDDMUC/dsh-free-search)
+WorkBuddy 接入 | 5.39.0 | [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy)
+Codex 子智能体 | 0.3.0-rc.1 | [@deepseek-ai/dsh-subagent-codex](https://github.com/deepseek-ai/deepseek-harness)
+Our Free Model · 第三方模型渠道 | 3.1.0 | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model/tree/6361c6276b9658ae59b8d41f8077d1fdfe62094e)
+用量与余额，需先安装 Our Free Model | 1.1.1 | [dsh-our-free-model-balance-zxp](https://github.com/zengxiangpeng123/dsh-our-free-model-balance-zxp)
+Browser Skill · 另需 bsk 和浏览器扩展 | 0.6.0 | [@wxg-prc-cpg/browser-skill-dsh-plugin](https://github.com/Tencent/BrowserSkill)
+B 站自动浏览，启用前检查账号与定时设置 | 2.5.4 | [dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll)
+Qoder 接入（需检查兼容性） | 1.27.1 | [@dmh2002/dsh-connect-qoder](https://github.com/dingminhua/dsh-connect-qoder)
+NTR · ACP 客户端（需检查加载状态） | 0.6.1 | [dsh-ntr](https://github.com/GDWhisper/dsh-ntr)
+
+各插件归原作者所有，许可见对应仓库。
 
 <details>
 <summary>界面预览 · 对话导入和桌面宠物</summary>
@@ -84,6 +66,6 @@ B 站搜索 | 0.1.2 | [dsh-bili-search](https://github.com/Very12345/dsh-bili-se
 
 ## 版本与更新
 
-- [发布记录](../../releases) · [SHA256SUMS](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/SHA256SUMS) · [版本和安装来源](pack.json) · [文件白名单](files.json)
-- GitHub Actions 每周检查上游，在 [检查报告](../../actions/workflows/check.yml) 的 Summary 中列出变化。维护者复核后修改 pack.json 的版本号、插件版本、提交和 spec，必要时调整 files.json。合入 main 后自动构建、用 Quick Setup 读取器测试并发布。旧版保留在 Releases。
+- [发布记录](https://github.com/Very12345/dsh-plugin-pack/releases) · [SHA256SUMS](https://github.com/Very12345/dsh-plugin-pack/releases/latest/download/SHA256SUMS) · [版本和安装来源](pack.json) · [文件白名单](files.json)
+- GitHub Actions 每周检查上游，在 [检查报告](https://github.com/Very12345/dsh-plugin-pack/actions/workflows/check.yml) 的 Summary 中列出变化。维护者复核后修改 pack.json 的版本号、插件版本、提交和 spec，必要时调整 files.json。合入 main 后自动构建、用 Quick Setup 读取器测试并发布。旧版保留在 Releases。
 - 下载链接指向最新发布。已安装的环境不会被远程更改。升级前自行备份，重新导入并核对差异。完整包由公开 GitHub 提交生成，文本清单锁定 npm 版本。读取测试不覆盖每台机器的安装、登录和运行情况。

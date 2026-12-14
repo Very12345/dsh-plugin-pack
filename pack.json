@@ -1,6 +1,6 @@
 {
   "harness": "0.3.0-rc.1",
-  "version": "2026.12.14",
+  "version": "2026.12.14.2",
   "plugins": [
     {
       "name": "@very12345/dsh-archive-delete",
@@ -185,23 +185,24 @@
       "repo": "c1overzz/dsh-bili-scroll",
       "title": "B 站自动浏览，启用前检查账号与定时设置",
       "spec": "dsh-bili-scroll@2.5.4"
+    },
+    {
+      "name": "@dmh2002/dsh-connect-qoder",
+      "version": "1.27.1",
+      "repo": "dingminhua/dsh-connect-qoder",
+      "title": "Qoder 接入（需检查兼容性）",
+      "spec": "@dmh2002/dsh-connect-qoder@1.27.1"
+    },
+    {
+      "name": "dsh-ntr",
+      "version": "0.6.1",
+      "repo": "GDWhisper/dsh-ntr",
+      "title": "NTR · ACP 客户端（需检查加载状态）",
+      "spec": "dsh-ntr@0.6.1"
     }
   ],
   "presets": {
-    "lite": [
-      "@very12345/dsh-skill-manager",
-      "dsh-agent-session-import",
-      "dsh-import-compact"
-    ],
-    "developer": [
-      "@very12345/dsh-skill-manager",
-      "dsh-agent-session-import",
-      "dsh-import-compact",
-      "@very12345/dsh-bash-windows",
-      "@very12345/dsh-ssh-workspace",
-      "dsh-cross-session-approval"
-    ],
-    "full": [
+    "all": [
       "@very12345/dsh-archive-delete",
       "@very12345/dsh-bash-windows",
       "@very12345/dsh-codex-pet",
@@ -212,29 +213,22 @@
       "dsh-agent-session-import",
       "dsh-bili-search",
       "dsh-cross-session-approval",
-      "dsh-import-compact"
-    ],
-    "recommended": [
-      "@very12345/dsh-skill-manager",
-      "dsh-agent-session-import",
       "dsh-import-compact",
-      "dsh-cross-session-approval",
       "dshmarket",
       "@restregular/dsh-memory",
       "dsh-context",
       "dsh-mermaid",
       "@linxin666/dsh-client-ui-task-board",
-      "dsh-free-search"
-    ],
-    "models": [
+      "dsh-free-search",
       "dsh-connect-workbuddy",
       "@deepseek-ai/dsh-subagent-codex",
       "dsh-our-free-model",
-      "dsh-our-free-model-balance-zxp"
-    ],
-    "extras": [
+      "dsh-our-free-model-balance-zxp",
       "@wxg-prc-cpg/browser-skill-dsh-plugin",
-      "dsh-bili-scroll"
+      "dsh-bili-scroll",
+      "@dmh2002/dsh-connect-qoder",
+      "dsh-ntr"
     ]
-  }
+  },
+  "defaultPreset": "all"
 }
