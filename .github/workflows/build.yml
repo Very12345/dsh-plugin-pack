@@ -1,0 +1,44 @@
+name: Build Quick Setup packs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [pack.json, files.json, build.py, verify.mjs, .github/workflows/build.yml]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: packs
+          path: dist/
+      - name: Check files with Quick Setup readers
+        run: |
+          for lib in tar-extract plugin-list; do
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/MR1ZK/dsh-quick-setup/04ebf0582e4add4c71a959e4020381e38980b446/lib/$lib.js" -o "$lib.mjs"
+          done
+          node verify.mjs
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: packs
+          path: dist
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          sha256sum -c SHA256SUMS
+          tag="v$(jq -r .version pack.json)"
+          gh release create "$tag" ./* -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "DSH Plugin Pack $tag" --notes "推荐组合请同时下载 recommended.dshpack.tgz 和 recommended.plugins.txt。详细步骤及可选模型见仓库首页。"
