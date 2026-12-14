@@ -1,0 +1,32 @@
+name: Check upstream versions
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * 1'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Compare GitHub HEAD and npm latest with pins
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, urllib.request
+          print("插件 | 固定版本或提交 | 上游 | 状态")
+          print("---|---|---|---")
+          for p in json.load(open("pack.json"))["plugins"]:
+              pin = p.get("sha",p["version"])
+              try:
+                  if "sha" in p:
+                      latest = json.load(urllib.request.urlopen("https://api.github.com/repos/"+p["repo"]+"/commits/HEAD",timeout=10))["sha"]
+                  else:
+                      latest = json.load(urllib.request.urlopen("https://registry.npmjs.org/"+p["name"].replace("/","%2f")+"/latest",timeout=10))["version"]
+                  status = "一致" if pin==latest else "待复核"
+              except Exception:
+                  latest,status = "—","查询失败"
+              print(p["name"],pin[:18],latest[:18],status,sep=" | ")
+          PY
